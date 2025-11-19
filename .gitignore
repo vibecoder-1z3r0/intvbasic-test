@@ -1,0 +1,19 @@
+# Assembly output
+*.asm
+
+# Binary outputs
+*.bin
+*.rom
+*.cfg
+*.lst
+
+# IntyBASIC intermediate files
+*.sym
+
+# Tool directories (don't commit downloaded tools)
+/tools/IntyBASIC/
+/tools/jzintv/
+
+# Backup files
+*~
+*.bak
